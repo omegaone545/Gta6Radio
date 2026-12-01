@@ -13,5 +13,5 @@
   "category": "Música y audio",
   "isFeatured": true,
   "screenshots": ["https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/primera.png","https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/segunda.png","https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/tercera.png","https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/cuarta.png","https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/quinta.png"],
-  "whatsNew": ""
+  "whatsNew": "Nuevo carrusel CoverFlow 3D en vertical, interfaz horizontal ajustada para mostrar siempre canción y artista, descargas mucho más rápidas con reanudación automática, fondo ambiental vibrante y mejoras al apagar la radio."
 }
