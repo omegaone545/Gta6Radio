@@ -12,6 +12,6 @@
   "apkUrl": "https://github.com/omegaone545/Gta6Radio/releases/latest/download/LeonidaRadio.apk",
   "category": "Música y audio",
   "isFeatured": true,
-  "screenshots": [],
+  "screenshots": ["https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/primera.png","https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/segunda.png","https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/tercera.png","https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/cuarta.png","https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/quinta.png"],
   "whatsNew": ""
 }
