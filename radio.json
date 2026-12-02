@@ -4,7 +4,7 @@
   "tagline": "La banda sonora de la carretera",
   "description": "Recorre cualquier carretera al ritmo de Leonida y Vice City. 23 emisoras siempre en el aire —como Flash FM, Cocoteo FM, Emotion 98.3 o V-Rock— listas para acompañarte en cada viaje. Desliza el dial, sube el volumen a tope y disfruta",
   "iconUrl": "https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/icono_leonida_radio.png",
-  "version": "1.2",
+  "version": "1.3",
   "downloads": "10K+",
   "rating": 4.8,
   "ratingCount": "1,250",
@@ -13,5 +13,5 @@
   "category": "Música y audio",
   "isFeatured": true,
   "screenshots": ["https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/primera.png","https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/segunda.png","https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/tercera.png","https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/cuarta.png","https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/quinta.png"],
-  "whatsNew": "Nuevo carrusel CoverFlow 3D en vertical, interfaz horizontal ajustada para mostrar siempre canción y artista, descargas mucho más rápidas con reanudación automática, fondo ambiental vibrante y mejoras al apagar la radio."
+  "whatsNew": "• Nueva navegación vertical en 3 secciones (Ajustes, Radio y Podcasts), con separación total entre emisoras musicales y tertulias.\n• Nuevo carrusel CoverFlow 3D en vertical e interfaz horizontal optimizada para mostrar siempre la emisora, canción y artista sin cortes.\n• Modo Noche automático según la hora y fecha en España, con interruptor para activarlo o desactivarlo desde Ajustes.\n• Vibración háptica tipo dial al cambiar de emisora y nueva pantalla de Estadísticas de carretera.\n• Descargas mucho más rápidas, con hasta 2 descargas simultáneas en el dial, descarga inicial de 2 en 2 y reanudación automática.\n• Cambio instantáneo de emisora sin estática.\n• Nuevo fondo ambiental vibrante y mejoras en el comportamiento al apagar la radio."
 }
